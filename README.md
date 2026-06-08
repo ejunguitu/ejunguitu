@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-No pude extraer datos fiables del perfil de LinkedIn desde la búsqueda pública, así que te dejo un README profesional en Markdown con el enlace incluido y campos fáciles de personalizar. Un buen README debe explicar quién eres, qué haces, tus proyectos, tecnologías y vías de contacto. ([copicode.com][1])
 
 # 👋 Hola, soy `ejunguitu`
 
